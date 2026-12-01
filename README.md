@@ -9,3 +9,5 @@ Pipeline de datos Batch y Streaming (micro-lotes) para la ingesta, procesamiento
 6. Guía de Uso: Comandos para ejecutar el proyecto y ejemplos prácticos de código.
 7. Estructura del Proyecto: Árbol de carpetas simplificado si el código es complejo.
 8. Autores y Agradecimientos: Créditos a los creadores, colaboradores o recursos utilizados.
+
+aaaaaaaaaaaaaaaaaaaa
